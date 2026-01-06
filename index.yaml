@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  mustafa:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-01-06T13:55:25.249152039Z"
+    description: A Helm chart for Kubernetes
+    digest: 8eb9812e97d9eb36c7fd9e575161dc421871c1a873c2f426b54d1558c83b5ef3
+    name: mustafa
+    type: application
+    urls:
+    - mustafa-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-01-06T13:55:25.248638824Z"
